@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# بعد رفع الموقع، فعّل السطر التالي واستبدل الدومين بدومينك الحقيقي:
+# Sitemap: https://example.com/sitemap.xml
